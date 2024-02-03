@@ -10,3 +10,5 @@ DS meeting:
 next meeting group2:
 2024/02/05, 6 pm, Cara and Julia will attend
 
+evtl. kurzes Meeting am Mittwoch 17 Uhr um Selinay upzudaten, sie hat Klausur bis Dienstag.
+
