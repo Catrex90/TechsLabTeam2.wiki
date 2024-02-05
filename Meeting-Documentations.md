@@ -1,5 +1,6 @@
-# 2024/02/02
-## Hackathon
+
+
+## 2024/02/02, Saturday, Hackathon
 
 weekly schedule:
 mondays 6 pm
