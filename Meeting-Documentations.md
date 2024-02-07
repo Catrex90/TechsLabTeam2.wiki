@@ -26,6 +26,7 @@ Project: https://www.kaggle.com/code/jesperdramsch/the-reason-we-re-happy
 * Repo, Wiki, Ordnerstrukturen wurden schon im Vorfeld erstellt.  
 * jeder hat unter Code, erstmal seine eigenes Jupyternotebook wo er coden kann und wo seine Pfade richtig gesetzt sind.  
 
+
 ## 2024/02/05, monday
 * Übersicht über die Daten gewonnen.
 * ein paar Spalten haben nicht so großen Nutzen, die kommen raus (agent, company). Da stehen nur IDs hinter an die wir nicht rankommen wegen Datenschutzgründen
