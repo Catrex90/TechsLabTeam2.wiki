@@ -39,4 +39,18 @@ Project: https://www.kaggle.com/code/jesperdramsch/the-reason-we-re-happy
 * dann folgt noch eine weitere Spezifizierung im Project Scope, Cara fügt noch was hinzu und Julia überarbeitet es bis Mittwoch. (Lizenzen fügen wir vermutlich erst später hinzu, ist aber in unser Projectboard ToDo aufgenommen worden)
 * die Frage war aufgekommen, ob es neuere Daten gibt. Die Daten beruhen auf einem Paper: https://www.sciencedirect.com/science/article/pii/S2352340918315191#bib4. Dort stehen die Kürzel Erklärungen. Die Daten haben die Autoren von der hotels’ PMS databases’ servers by executing a TSQL query on SQL Server Studio Manager. Frage noch nicht gänzlich geklärt.
 
+## 2024/02/08, thursday 
+
+* Spring-Call mit der Gruppe
+* Vorstellung des Project-Scopes und der Tickets 
+* Tickets sollen Start- und Enddatum haben, vor allem wegen Roadmap am Ende 
+* Ab jetzt jeder Spring-Call kurze Präsentation von jeder Gruppe (5 min + 5 min Q&A) 
+* Präsentation: 
+   - Startseite
+   - Team
+   - vllt. Flow-Chart
+   - Was haben wir erledigt?
+   - Was noch zu tun? 
+
+
 
