@@ -59,8 +59,8 @@ Project: https://www.kaggle.com/code/jesperdramsch/the-reason-we-re-happy
 * Übersicht über aktuellen Stand  
 * To-Dos bis zum nächsten Meeting besprochen 
 * Rollen für diese Woche umverteilt
-  😎 PM: Julia  
-  🤓 Docs: Selinay
+ - 😎 PM: Julia  
+ - 🤓 Docs: Selinay
 
 
 
