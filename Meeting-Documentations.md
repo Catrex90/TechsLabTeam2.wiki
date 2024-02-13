@@ -53,4 +53,15 @@ Project: https://www.kaggle.com/code/jesperdramsch/the-reason-we-re-happy
    - Was noch zu tun? 
 
 
+## 2024/02/13, tuesday
+
+* Update-Call 
+* Übersicht über aktuellen Stand  
+* To-Dos bis zum nächsten Meeting besprochen 
+* Rollen für diese Woche umverteilt
+  :sunglasses: PM: Julia  
+  :nerd_face: Docs: Selinay
+
+
+
 
