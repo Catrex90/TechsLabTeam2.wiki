@@ -63,5 +63,15 @@ Project: https://www.kaggle.com/code/jesperdramsch/the-reason-we-re-happy
  - 🤓 Docs: Selinay
 
 
+## 2024/02/19, monday
+
+* Übersicht über aktuellen Stand 
+  - Fragen zu Ende geplottet
+* Präsentation bearbeitet für Sprint-Call
+* Miro-Board erstellt: Brainstorming Happiness-Dataset
+* Neue Tickets erstellt:
+  - Dataset durchgehen & Brainstorming 
+ - 😎 PM: Julia  
+ - 🤓 Docs: Selinay
 
 
