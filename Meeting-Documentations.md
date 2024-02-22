@@ -41,10 +41,10 @@ Project: https://www.kaggle.com/code/jesperdramsch/the-reason-we-re-happy
 
 ## 2024/02/08, thursday 
 
-* Spring-Call mit der Gruppe
+* Sprint-Call mit der Gruppe
 * Vorstellung des Project-Scopes und der Tickets 
 * Tickets sollen Start- und Enddatum haben, vor allem wegen Roadmap am Ende 
-* Ab jetzt jeder Spring-Call kurze Präsentation von jeder Gruppe (5 min + 5 min Q&A) 
+* Ab jetzt jeder Sprint-Call kurze Präsentation von jeder Gruppe (5 min + 5 min Q&A) 
 * Präsentation: 
    - Startseite
    - Team
@@ -74,4 +74,9 @@ Project: https://www.kaggle.com/code/jesperdramsch/the-reason-we-re-happy
  - 😎 PM: Julia  
  - 🤓 Docs: Selinay
 
+## 2024/02/22, thursday
 
+* Sprint-Call in der Gruppe 
+* Anwesend: Cara und Selinay
+* Update über aktuellen Stand und die nächsten Schritte
+* Wunsch für nächstes Mal: Tickets priorisieren und andere Darstellungsmöglichkeiten für Graphen wählen (z.B. andere Arten von Balken-  Diagrammen, etc.) 
