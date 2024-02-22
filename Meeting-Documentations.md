@@ -79,4 +79,4 @@ Project: https://www.kaggle.com/code/jesperdramsch/the-reason-we-re-happy
 * Sprint-Call in der Gruppe 
 * Anwesend: Cara und Selinay
 * Update über aktuellen Stand und die nächsten Schritte
-* Wunsch für nächstes Mal: Tickets priorisieren und andere Darstellungsmöglichkeiten für Graphen wählen (z.B. andere Arten von Balken-  Diagrammen, etc.) 
+* Wunsch für nächstes Mal: Tickets priorisieren und andere Darstellungsmöglichkeiten für Graphen wählen (z.B. andere Arten von Balken-  Diagrammen, etc.) und Zahlen angeben für die Diagramme
