@@ -80,3 +80,10 @@ Project: https://www.kaggle.com/code/jesperdramsch/the-reason-we-re-happy
 * Anwesend: Cara und Selinay
 * Update über aktuellen Stand und die nächsten Schritte
 * Wunsch für nächstes Mal: Tickets priorisieren und andere Darstellungsmöglichkeiten für Graphen wählen (z.B. andere Arten von Balken-  Diagrammen, etc.) und Zahlen angeben für die Diagramme
+
+## 2024/02/26, monday
+* Selinay konnte aus persönlichen Gründen nicht teilnehmen
+* wir haben kurz über unser bisheriges Brainstorming zu der Datenkombi aus Happiness Report und Hotels gesprochen, sind aber noch unschlüssig, wie sinnvoll dies Kombination ist
+*Julia wird die beiden Tabellen schon mal mergen
+*unsere bisherigen Graphen sammeln wir in einem separaten Feld im Miro Board um eine bessere Übersicht zu haben
+*Cara geht in der nächsten Woche der Gästezahl pro Buchung nach und ob und wie viele Familien/Gäste mit Kindern anreisen. 
