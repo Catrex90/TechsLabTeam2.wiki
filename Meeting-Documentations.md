@@ -84,6 +84,10 @@ Project: https://www.kaggle.com/code/jesperdramsch/the-reason-we-re-happy
 ## 2024/02/26, monday
 * Selinay konnte aus persönlichen Gründen nicht teilnehmen
 * wir haben kurz über unser bisheriges Brainstorming zu der Datenkombi aus Happiness Report und Hotels gesprochen, sind aber noch unschlüssig, wie sinnvoll dies Kombination ist
-*Julia wird die beiden Tabellen schon mal mergen
+*Julia wird die Ländernamen anpassen
+*Selinay soll die drei Tabellen zu Happiness mergen (unter Vorbehalt)
 *unsere bisherigen Graphen sammeln wir in einem separaten Feld im Miro Board um eine bessere Übersicht zu haben
 *Cara geht in der nächsten Woche der Gästezahl pro Buchung nach und ob und wie viele Familien/Gäste mit Kindern anreisen. 
+*Neue Rollen:
+ - 😎 PM: Selinay 
+ - 🤓 Docs: Cara
