@@ -6,4 +6,4 @@
 | Ozon | [Alle Datensets](https://www.lanuv.nrw.de/umwelt/luft/immissionen/berichte-und-trends/einzelwerte-kontinuierlicher-messungen) |[Datenlizenz Deutschland – Zero – Version 2.0](https://www.govdata.de/web/guest/dl-de/zero-2-0)|
 |Stickstoffoxid | [Alle Datensets](https://www.lanuv.nrw.de/umwelt/luft/immissionen/berichte-und-trends/einzelwerte-kontinuierlicher-messungen) |[Datenlizenz Deutschland – Zero – Version 2.0](https://www.govdata.de/web/guest/dl-de/zero-2-0)|
 |Feinstaub | [Alle Datensets](https://www.lanuv.nrw.de/umwelt/luft/immissionen/berichte-und-trends/einzelwerte-kontinuierlicher-messungen) |[Datenlizenz Deutschland – Zero – Version 2.0](https://www.govdata.de/web/guest/dl-de/zero-2-0)|
-| Country Codes  | [Kaggle BDILL](https://www.kaggle.com/datasets/wbdill/country-codes-iso-3166)  | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)  |
+| Country Codes (without geomatry) | [Kaggle BDILL](https://www.kaggle.com/datasets/wbdill/country-codes-iso-3166)  | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)  |
