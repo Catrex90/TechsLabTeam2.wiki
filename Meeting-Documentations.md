@@ -91,3 +91,12 @@ Project: https://www.kaggle.com/code/jesperdramsch/the-reason-we-re-happy
 *Neue Rollen:
  - 😎 PM: Selinay 
  - 🤓 Docs: Cara
+
+## 2024/03/04
+* Selinay hatte beim mergen der verschiedenen Jahre der Happiness Daten einige Schwierigkeiten, weil die Spalten alle unterschiedlich benannt waren. Außerdem gibt es sehr viele Null Werte
+* Julia hat versucht, die Hotel Datei in Bezug auf die Geodaten der Länder anzupassen, damit wir sie mit den Happiness Daten mergen könnten, aber die Datei war zunächst zu groß, sodass Julia auf eine andere kleine CSV-Datei mit Ländernkürzeln zurück greifen musste
+*Cara hat ihre Datenanalyse vorgestellt, es gibt ein Problem ein Sunburst Diagramm zu plotten und andere Diagramme abzuspeichern
+*Bis Donnerstag ergänzen wir unsere Präsi für das Data Science-Meeting am Donnerstag
+*Julia und Selinay mergen die beiden Tabellen zu Happiness und Hotel
+*Julia sucht nach Korrelationsmodellen, um zu gucken ob Happiness und Länder zusammen passen
+*Cara macht eine Deep Dive zu den Gästen, basierend auf den Daten, die sie schon erhoben hat.
