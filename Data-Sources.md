@@ -9,3 +9,8 @@
 | Country Codes (without geomatry) | [Kaggle BDILL](https://www.kaggle.com/datasets/wbdill/country-codes-iso-3166)  | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)  |
 | How to show data on a map (Geopandas) | [Quisl](https://quisl.de/b/wie-du-weltkarten-mit-python-erstellst-geopandas-in-vier-schritten/) | |
 | map from | [www.naturalearthdata.com, Medium scale data, 1:50m –> Cultural –> Admin 0 - Countries](https://www.naturalearthdata.com/downloads/50m-cultural-vectors/) | |
+
+
+## Used Libraries
+
+pandas, matplotlib, geopandas
