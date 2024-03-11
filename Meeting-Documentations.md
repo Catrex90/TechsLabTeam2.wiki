@@ -100,3 +100,8 @@ Project: https://www.kaggle.com/code/jesperdramsch/the-reason-we-re-happy
 *Julia und Selinay mergen die beiden Tabellen zu Happiness und Hotel
 *Julia sucht nach Korrelationsmodellen, um zu gucken ob Happiness und Länder zusammen passen
 *Cara macht eine Deep Dive zu den Gästen, basierend auf den Daten, die sie schon erhoben hat.
+
+## 2024/03/11
+* Cara hat die neuen Datenergebnisse vorgestellt
+*Julia ist noch in der Recherche zu Korrelationsmodellen
+*Selinai hat die Happiness-Tabellen gemerged und brauchte Hilfe beim pullen
