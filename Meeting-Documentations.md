@@ -103,5 +103,13 @@ Project: https://www.kaggle.com/code/jesperdramsch/the-reason-we-re-happy
 
 ## 2024/03/11
 * Cara hat die neuen Datenergebnisse vorgestellt
-*Julia ist noch in der Recherche zu Korrelationsmodellen
-*Selinai hat die Happiness-Tabellen gemerged und brauchte Hilfe beim pullen
+* Julia ist noch in der Recherche zu Korrelationsmodellen
+* Selinay hat die Happiness-Tabellen gemerged und brauchte Hilfe beim pullen
+
+## 2024/03/13 
+* Anwesend: Cara und Selinay (Julia ist im Urlaub)
+* PM: Cara 
+* Doku: Selinay übernimmt für Julia 
+* Plan für nächste Woche besprochen & Tickets aktualisiert 
+* 2017 File mit geänderten Spaltennamen hochgeladen 
+
