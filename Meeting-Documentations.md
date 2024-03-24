@@ -113,3 +113,6 @@ Project: https://www.kaggle.com/code/jesperdramsch/the-reason-we-re-happy
 * Plan für nächste Woche besprochen & Tickets aktualisiert 
 * 2017 File mit geänderten Spaltennamen hochgeladen 
 
+## 2024/03/24
+* Julia und Selinay Update Meeting Korrelationsanalyse
+
