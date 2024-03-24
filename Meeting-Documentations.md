@@ -115,4 +115,7 @@ Project: https://www.kaggle.com/code/jesperdramsch/the-reason-we-re-happy
 
 ## 2024/03/24
 * Julia und Selinay Update Meeting Korrelationsanalyse
+* es besteht eine Korrelation: Ein Spearman-Korrelationskoeffizient von 0,53 deutet auf eine moderate bis starke positive Korrelation zwischen der Häufigkeit der Länder und den Happiness Scores hin. Der sehr kleine p-Wert (2.58e-09) zeigt an, dass diese Korrelation statistisch signifikant ist, was bedeutet, dass die Wahrscheinlichkeit, eine solch starke Korrelation rein zufällig zu erhalten, äußerst gering ist.
+In anderen Worten bedeutet das, dass Länder mit höheren Happiness Scores tendenziell häufiger vertreten sind, während Länder mit niedrigeren Happiness Scores tendenziell seltener vertreten sind.
+* Plan für weiteres Vorgehen siehe Projektboard
 
